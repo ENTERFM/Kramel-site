@@ -39,14 +39,12 @@
 
   .panel{background:var(--panel);border-radius:30px;overflow:hidden;box-shadow:var(--shadow)}
 
-  /* ОБЛОЖКА — заглушка */
+  /* ОБЛОЖКА — твоё фото магазина, фокус на вывеске */
   .cover{
     height:220px;
     background:
-      linear-gradient(180deg, rgba(111,68,35,.08), rgba(111,68,35,.22)),
-      url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1400&q=80')
-      center/cover no-repeat,
-      linear-gradient(135deg,#e8c9a8,#c98d5a);
+      linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,.25) 100%),
+      url('cover.jpg') center 20% / cover no-repeat;
   }
 
   /* АВАТАР — твой logo.png */
@@ -98,11 +96,9 @@
   .link-card:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(111,68,35,.12)}
   .link-card .chev{margin-left:auto;color:#cbb69f;flex:none}
 
-  /* базовая плашка (для SVG-иконок соцсетей/часов/телефона) */
   .ico-sq{width:40px;height:40px;border-radius:12px;flex:none;display:grid;place-items:center;overflow:hidden}
   .ico-sq svg{width:22px;height:22px}
 
-  /* КРУГЛЫЙ МЕДАЛЬОН под твои кастом-логотипы ассортимента */
   .ico-sq.ico-round{
     width:52px;height:52px;border-radius:50%;
     background:#fff;border:1px solid #f1e4d6;
@@ -126,7 +122,7 @@
   <div class="panel">
 
     <!-- ШАПКА -->
-    <div class="cover" role="img" aria-label="Интерьер цветочной мастерской Карамель"></div>
+    <div class="cover" role="img" aria-label="Вывеска студии флористики Карамель"></div>
     <div class="avatar" aria-hidden="true"></div>
     <h1 class="brand">Карамель</h1>
     <p class="slogan">Подберём именно тот букет, который расскажет о ваших чувствах.</p>
